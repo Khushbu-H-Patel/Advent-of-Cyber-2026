@@ -34,7 +34,7 @@
 
 I started the practical by clicking the **View Site** button, which opens the PASSSEC arcade with three short missions.
 
-![PASSSEC arcade home screen](images/day2-passsec-arcade.png)
+![PASSSEC arcade home screen](screenshots/1-passsec-arcade.png)
 
 ### Mission 1 – The Break-In
 
@@ -42,7 +42,7 @@ I started the practical by clicking the **View Site** button, which opens the PA
 
 I opened the challenge and followed the on-screen instructions. It showed how a password gets cracked and why it fell. Completing it revealed the flag.
 
-![The Break-In completed](images/day2-the-break-in.png)
+![The Break-In completed](screenshots/2-the-break-in-flag.png)
 
 ### Mission 2 – The Stalker's Notebook
 
@@ -50,7 +50,7 @@ I opened the challenge and followed the on-screen instructions. It showed how a 
 
 I followed the instructions shown on the screen. This mission showed how attackers target a specific person using what they post online/publicly. Completing it revealed the flag.
 
-![The Stalker's Notebook completed](images/day2-the-stalkers-notebook.png)
+![The Stalker's Notebook completed](screenshots/3-the-stalkers-notebook-flag.png)
 
 ### Mission 3 – The Spare Key
 
@@ -58,4 +58,4 @@ I followed the instructions shown on the screen. This mission showed how attacke
 
 I followed the instruction shown on the screen. I broke in with a stolen password, then locked the account down with a password manager. Completing it revealed the flag.
 
-![The Spare Key completed](images/day2-the-spare-key.png)
+![The Spare Key completed](screenshots/4-the-spare-key-flag.png)
