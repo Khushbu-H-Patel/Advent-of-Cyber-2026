@@ -13,19 +13,23 @@
 ## Task 2 – What Makes a Password Weak
 
 **Q:** Which attacker technique reuses the same leaked password across multiple services?
+
 **A:** `C********* ******g`
 
 **Q:** What is the name of the error users make when they create passwords such as `qwerty`, `tyuiop`?
+
 **A:** `K******* **** ******n`
 
 ## Task 3 – A Password Nobody can guess
 
 **Q:** What is the most important best practice you should use in a password?
+
 **A:** `L*****`
 
 ## Task 4 – Managing and Protecting Passwords
 
 **Q:** What is the name of the password you can't forget when you are using a password manager?
+
 **A:** `M***** p*******`
 
 ---
