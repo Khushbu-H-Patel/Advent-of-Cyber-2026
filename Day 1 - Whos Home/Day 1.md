@@ -14,17 +14,21 @@
 ## Task 4 - Setting the Scene
 
 **Q:** What tells hardware what to do?
+
 **A:** `o******* ****m` (found in the explanation given in the task itself)
 
 ## Task 5 - Keys to the Workshop
 
 **Q:** Which group gives an account full control of a Windows machine?
+
 **A:** `A*************` (found in the explanation given in the task itself)
 
 **Q:** Which tool shows a record of events on a Windows machine?
+
 **A:** `E**** ****r` (found in the explanation given in the task itself)
 
 **Q:** What Event ID shows a successful login?
+
 **A:** `4***` (found in the explanation given in the task itself)
 
 ---
@@ -33,21 +37,21 @@
 
 I opened the site by clicking the **View Site** button in Task 6 and followed the steps given in the task.
 
-### Who is the Employee of the Month?
+**Q:** Who is the Employee of the Month?
 
-When I opened the mail, the announcement email gave the answer to this question.
+**A:** When I opened the mail, the announcement email gave the answer to this question.
 
 ![Employee of the Month email](screenshots/1-employee-of-the-month-mail.png)
 
-### Who is the new intern?
+**Q:** Who is the new intern?
 
-When I opened the notice board, one of the notes gave the answer to this question.
+**A:** When I opened the notice board, one of the notes gave the answer to this question.
 
 ![Notice board](screenshots/2-notice-board.png)
 
-### What is the flag you receive after disabling the imposter's account?
+**Q:** What is the flag you receive after disabling the imposter's account?
 
-**Investigating the logins**
+**A:** Investigating the logins
 
 I opened **Event Viewer**, went to **Windows Logs --> Security**, and filtered for Event ID `4624` (successful logon). There were three events on 1 Dec 2026:
 
