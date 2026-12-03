@@ -171,4 +171,4 @@ I reviewed all 11 emails in the Wareville inbox and classified each one as legit
 
 Classifying all the emails correctly cleared the pass threshold and revealed the flag.
 
-![Flag screen](images/14-flag-you-held-the-line.png)
+![Flag screen](screenshots/12-flag-you-held-the-line.png)
