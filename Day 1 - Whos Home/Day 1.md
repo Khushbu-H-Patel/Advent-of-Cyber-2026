@@ -14,17 +14,21 @@
 ## Task 4 - Setting the Scene
 
 **Q:** What tells hardware what to do?
+
 **A:** `o******* ****m` (found in the explanation given in the task itself)
 
 ## Task 5 - Keys to the Workshop
 
 **Q:** Which group gives an account full control of a Windows machine?
+
 **A:** `A*************` (found in the explanation given in the task itself)
 
 **Q:** Which tool shows a record of events on a Windows machine?
+
 **A:** `E**** ****r` (found in the explanation given in the task itself)
 
 **Q:** What Event ID shows a successful login?
+
 **A:** `4***` (found in the explanation given in the task itself)
 
 ---
