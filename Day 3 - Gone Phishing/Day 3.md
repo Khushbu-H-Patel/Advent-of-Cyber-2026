@@ -1,4 +1,4 @@
-# Advent of Cyber 2026 - Day 3: Gone Phishing
+# Day 3: Gone Phishing
 
 **Room:** https://tryhackme.com/room/phishing-aoc2026-o2380uhfet
 

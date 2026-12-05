@@ -1,4 +1,4 @@
-Day 5 - Open House
+# Day 5: Open House
 
 **Room:** https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy
 
