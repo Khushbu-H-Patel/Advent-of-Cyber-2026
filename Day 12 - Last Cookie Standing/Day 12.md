@@ -22,23 +22,23 @@ I started both machines: the attacker machine (AttackBox) and the lab machine.
 
 **Q:** What type of vulnerability can happen when multiple requests interact with the same resource at nearly the same time?
 
-**A:** `Race condition`
+**A:** `R*** ********n`
 
 **Q:** What makes a race condition possible when several requests reach the same resource before the backend updates its state?
 
-**A:** `timing`
+**A:** `t*****`
 
 **Q:** How many investigation tokens should one report generate?
 
-**A:** `One`
+**A:** `O**`
 
 **Q:** What HTTP method is used to issue the token?
 
-**A:** `POST`
+**A:** `P***`
 
 **Q:** Is the AI classifier the root cause of this vulnerability (yea/nay)?
 
-**A:** `nay`
+**A:** `n**`
 
 The AI Incident Reviewer is assist-only. It only classifies risk and recommends an action. The backend is responsible for enforcing the one-token rule.
 
