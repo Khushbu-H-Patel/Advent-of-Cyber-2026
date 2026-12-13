@@ -20,11 +20,11 @@ I opened the **Wareville Watch** site with the **View Site** button, clicked **B
 
 **Q:** Which device started the normal connection?
 
-**A:** `SCHOOL-LAPTOP-03`
+**A:** `S*****-******-*3`
 
 **Q:** Where was the connection going?
 
-**A:** `school.wareville.local`
+**A:** `s*****.*********.****l`
 
 The **source** is where the activity starts and the **destination** is where it was going.
 
@@ -36,19 +36,19 @@ The **source** is where the activity starts and the **destination** is where it 
 
 **Q:** What is the platform that collects logs from across the network and applies detection rules to them?
 
-**A:** `SIEM`
+**A:** `S***`
 
 **Q:** Logs that come from a device itself, such as a laptop or server, are which kind of log source?
 
-**A:** `Host sources`
+**A:** `H*** ******s`
 
 **Q:** What does a SIEM apply to the collected logs to decide what needs a person's attention?
 
-**A:** `detection rules`
+**A:** `d******** ****s`
 
 **Q:** What do we call a stored record of one or more events?
 
-**A:** `logs`
+**A:** `l***`
 
 ---
 
@@ -56,17 +56,17 @@ The **source** is where the activity starts and the **destination** is where it 
 
 **Q:** Before any detection rule matches it, what do we call the single generator controller access at 08:05?
 
-**A:** `Event`
+**A:** `E****`
 
 **Q:** Which context showed that the generator alert was expected?
 
-**A:** `maintenance schedule`
+**A:** `m********** *******e`
 
 The maintenance schedule listed a "Daily generator status check at 08:05", which matches the alert.
 
 **Q:** Does an alert alone confirm that an incident has happened?
 
-**A:** `No`
+**A:** `N*`
 
 To close the alert, I chose **Expected activity** ("Close it with the schedule as evidence").
 
@@ -80,15 +80,15 @@ The alert was "Grid controller heartbeat lost" on asset `GRID-TRAIN-01`, raised 
 
 **Q:** Which destination was not approved for GRID-TRAIN-01?
 
-**A:** `10.10.24.19`
+**A:** `1*.**.**.**`
 
 **Q:** What happened immediately after the repeated connections?
 
-**A:** The controller heartbeat stopped.
+**A:** T** ********** ********* *******.
 
 **Q:** What should McSkidy do with the alert?
 
-**A:** Escalate for investigation.
+**A:** E******* *** ************n.
 
 I pinned the two events that mattered:
 
@@ -108,11 +108,11 @@ I did not pin the other two events, because they are explained by the known cont
 
 **Q:** At this point, is the grid activity a confirmed incident, or still a lead to investigate?
 
-**A:** `Lead to investigate`
+**A:** `L*** ** **********e`
 
 **Q:** Should the hand-off name who caused the activity?
 
-**A:** `No`
+**A:** `N*`
 
 **Q:** Complete the patrol in Wareville Watch. What is the flag revealed on the case-closed screen?
 
