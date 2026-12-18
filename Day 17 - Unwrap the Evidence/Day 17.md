@@ -21,8 +21,6 @@ I started the lab machine given in Task 1.
 
 ## Task 2 - Bringing the Evidence Back to Life
 
-### What does `file` report?
-
 **Q:** When you first run the `file` command on the evidence (before repairing it), what does the system report the file type as?
 
 **A:** `d**a`
@@ -34,8 +32,6 @@ file grid_dump
 ```
 
 ![file reports grid_dump as plain data](screenshots/2-file-command-data.png)
-
-### Repairing the file
 
 **Q:** What type of file is the evidence?
 
@@ -57,8 +53,6 @@ file grid_dump              # now reports JPEG image data
 **Q:** What is the full magic byte signature (in hex) you restored to revive the evidence file?
 
 **A:** `F* ** *F`
-
-### The operation name
 
 **Q:** What did the bandits name this operation?
 
@@ -110,8 +104,6 @@ strings grid_dump
 
 ![strings output with the vault key masked](screenshots/9-strings-vault-key.png)
 
-### Hidden file type
-
 **Q:** According to the `binwalk` output, what type of file is hidden inside the image?
 
 **A:** `zip`
@@ -141,5 +133,3 @@ cat orders.txt
 **Q:** According to the note, what must be disabled to restore the power?
 
 **A:** `g*** ******t`
-
-
